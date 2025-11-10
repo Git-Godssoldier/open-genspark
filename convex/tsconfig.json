@@ -1,0 +1,12 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "types": ["convex"],
+    "jsx": "preserve",
+    "strict": true
+  },
+  "include": ["./**/*"],
+  "exclude": ["node_modules", "_generated"]
+}
